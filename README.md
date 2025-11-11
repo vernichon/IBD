@@ -1,2 +1,2 @@
 # IBD
-Module for following IBD symptoms
+Odoo Module for following IBD symptoms
